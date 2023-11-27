@@ -7,3 +7,6 @@ Welcome to the CS509 wiki!
 ![Screenshot (16)](https://github.com/Karthickdhi/CS509/assets/150358725/12be0bc2-78f5-45a8-beb2-a06dac02a8e8)
 ![Screenshot (18)](https://github.com/Karthickdhi/CS509/assets/150358725/7c0073a6-e8c2-45b2-8849-e81b545f142b)
 ![Screenshot (19)](https://github.com/Karthickdhi/CS509/assets/150358725/2647dd07-0b02-4f0d-b616-c3a6aec49684)
+![Screenshot (20)](https://github.com/Karthickdhi/CS509/assets/150358725/072b98f8-98f4-4ded-97e2-839af90504f8)
+![Screenshot (21)](https://github.com/Karthickdhi/CS509/assets/150358725/1f347455-c048-4562-93d8-c152f37ca6ed)
+![Screenshot (22)](https://github.com/Karthickdhi/CS509/assets/150358725/57cdfac6-6eb8-4a77-9e40-e0d13b052f28)
